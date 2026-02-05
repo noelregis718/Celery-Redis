@@ -192,6 +192,12 @@ You can test the API using the interactive documentation at:
 | `BROKER_URL` | Redis broker URL for Celery | `redis://localhost:6379/0` |
 | `BACKEND_URL` | Redis backend URL for Celery results | `redis://localhost:6379/0` |
 
+## 👨‍💻 Author
+
+**Noel Regis**
+- Email: noelregis718@gmail.com
+- GitHub: [@noelregis718](https://github.com/noelregis718)
+
 ## 🤝 Contributing
 
 1. Fork the repository
